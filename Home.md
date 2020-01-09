@@ -1,3 +1,9 @@
 # Bienvenu sur le Wiki de Filerenamer !
 
-C'est sur cette page que vous pourrez trouver toutes les informations nécessaires à l'utilisation de Filerenamer et à son éventuel développement...
+### Cette page contient tous les liens des pages du wiki pour les informations nécessaires à propos de l'application **Filerenamer**.
+
+## Utilisation:
+
+## Développement:
+
+## Bugs et erreurs connues:
